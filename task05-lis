@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>HTML Lists</title>
+</head>
+
+<body>
+
+    <h1>HTML Lists Example</h1>
+
+    <!-- Ordered List -->
+
+    <h2>1. Ordered List</h2>
+
+    <p>My Daily Routine:</p>
+
+    <ol>
+        <li>Wake up early</li>
+        <li>Brush my teeth</li>
+        <li>Have breakfast</li>
+        <li>Go to college</li>
+        <li>Study HTML</li>
+    </ol>
+
+
+    <!-- Unordered List -->
+
+    <h2>2. Unordered List</h2>
+
+    <p>My Favourite Fruits:</p>
+
+    <ul>
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Orange</li>
+        <li>Banana</li>
+        <li>Grapes</li>
+    </ul>
+
+
+    <!-- Ordered List Types -->
+
+    <h2>3. Ordered List Types</h2>
+
+    <ol type="A">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ol>
+
+    <ol type="I">
+        <li>Computer</li>
+        <li>Mobile</li>
+        <li>Laptop</li>
+    </ol>
+
+
+    <!-- Unordered List Types -->
+
+    <h2>4. Unordered List Types</h2>
+
+    <ul type="circle">
+        <li>Red</li>
+        <li>Blue</li>
+        <li>Green</li>
+    </ul>
+
+    <ul type="square">
+        <li>Pen</li>
+        <li>Pencil</li>
+        <li>Eraser</li>
+    </ul>
+
+
+    <!-- Nested List -->
+
+    <h2>5. Nested List</h2>
+
+    <ul>
+        <li>Frontend Development
+            <ol>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ol>
+        </li>
+
+        <li>Backend Development
+            <ol>
+                <li>Python</li>
+                <li>Java</li>
+                <li>PHP</li>
+            </ol>
+        </li>
+    </ul>
+
+</body>
+
+</html>
